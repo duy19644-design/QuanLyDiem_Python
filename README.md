@@ -53,4 +53,4 @@ python3 -m unittest discover -s tests -v
 ## 7. Thông tin tác giả
 - Họ tên: Nguyễn Danh Trung
 - Mã sinh viên: 2400684
-- Lớp: K4828-CNTT1
+- Lớp: K4828_CNTT1
